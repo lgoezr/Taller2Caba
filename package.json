@@ -1,0 +1,40 @@
+{
+  "name": "caba-arbitros-express",
+  "version": "1.0.0",
+  "description": "API REST para gestión de árbitros - CABA Pro",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lgoezr/Taller2Caba.git"
+  },
+  "keywords": ["express", "api", "arbitros", "caba", "aws", "s3"],
+  "author": "Tu Nombre",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lgoezr/Taller2Caba/issues"
+  },
+  "homepage": "https://github.com/lgoezr/Taller2Caba#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.922.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "multer-s3": "^3.0.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
